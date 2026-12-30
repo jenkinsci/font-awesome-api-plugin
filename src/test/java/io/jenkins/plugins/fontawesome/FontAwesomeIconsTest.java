@@ -1,6 +1,6 @@
 package io.jenkins.plugins.fontawesome;
 
-import static org.assertj.core.api.Assertions.*;
+import static org.assertj.core.api.Assertions.assertThat;
 
 import edu.umd.cs.findbugs.annotations.CheckForNull;
 import java.nio.file.Files;
@@ -24,6 +24,7 @@ import org.junit.jupiter.params.provider.NullSource;
  *
  * @author strangelookingnerd
  */
+@SuppressWarnings("PMD.ControlFlowInTest")
 class FontAwesomeIconsTest {
     @BeforeAll
     static void init() {
